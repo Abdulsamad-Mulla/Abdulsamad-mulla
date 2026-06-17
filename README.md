@@ -21,4 +21,4 @@ Machine learning project to predict customer churn.
 Interactive Power BI dashboard.
 
 ## Connect With Me
-LinkedIn: https://www.linkedin.com/in/YOUR-LINKEDIN-PROFILE
+LinkedIn: https://www.linkedin.com/in/abdulsamad
