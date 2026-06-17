@@ -1,16 +1,24 @@
-## Hi there 👋
+## About Me
 
-<!--
-**Abdulsamad-Mulla/Abdulsamad-mulla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student
 
-Here are some ideas to get you started:
+📊 Aspiring Data Analyst passionate about transforming data into actionable insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💡 Skilled in SQL, Power BI, Excel, and Python for data analysis and visualization.
+
+📈 Interested in Business Intelligence, Dashboard Development, Data Cleaning, and Data Analytics projects.
+
+🚀 Currently building real-world Data Analyst projects and expanding my analytical skills.
+
+# Featured Projects
+### Retail Sales Analysis
+SQL-based sales analysis project.
+
+### Customer Churn Analysis
+Machine learning project to predict customer churn.
+
+### Credit Card Transaction Dashboard
+Interactive Power BI dashboard.
+
+## Connect With Me
+LinkedIn: https://www.linkedin.com/in/YOUR-LINKEDIN-PROFILE
